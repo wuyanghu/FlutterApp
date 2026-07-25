@@ -14,6 +14,7 @@ import 'package:flutter_demo/state_management/provider/share_provider_page.dart'
 import 'package:flutter_demo/state_management/bloc/bloc_demo_page.dart';
 import 'package:flutter_demo/state_management/bloc/bloc_example.dart';
 import 'package:flutter_demo/state_management/getx/get_page.dart';
+import 'package:flutter_demo/state_management/riverpod/riverpod_demo_page.dart';
 import 'package:flutter_demo/switch/switch_demo.dart';
 import 'package:flutter_demo/tab_demo/tab_demo.dart';
 import 'package:flutter_demo/util/util.dart';
@@ -75,6 +76,7 @@ Map<String, WidgetBuilder> getFlutterDemoRoutes() {
     BlocDemoPage.route: (BuildContext context) => BlocDemoPage(),
     BlocExample.route: (BuildContext context) => BlocExample(),
     GetPage.route: (BuildContext context) => GetPage(),
+    RiverpodDemoPage.route: (BuildContext context) => RiverpodDemoPage(),
     CustomPaintPage.route: (BuildContext context) => CustomPaintPage(),
     GradientCircularProgressPage.route: (BuildContext context) =>
         GradientCircularProgressPage(),
@@ -198,6 +200,7 @@ class _FlutterDemoHomePageState extends State<FlutterDemoHomePage> {
           _buildItem("bloc_demo", routeName: BlocDemoPage.route),
           _buildItem("bloc_官方demo", routeName: BlocExample.route),
           _buildItem("get_demo", routeName: GetPage.route),
+          _buildItem("riverpod_demo", routeName: RiverpodDemoPage.route),
           Divider(
             indent: 1,
           ),
