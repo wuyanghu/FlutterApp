@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 
 import '../../animations/scale_animation_page.dart';
-import '../../provider/Chapter7/share_data_widget.dart';
-import '../../provider/Chapter7/shopping.dart';
+import '../../state_management/inherited_widget/share_data_widget.dart';
+import '../../state_management/provider/shopping.dart';
 import '../WP2Chapter.dart';
 import '../WP3Chapter.dart';
 import '../WP4Chapter.dart';

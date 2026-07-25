@@ -2,7 +2,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:flutter_demo/status_manager/bloc_demo/bloc_example.dart';
+import 'package:flutter_demo/state_management/bloc/bloc_example.dart';
 
 mixin RenderObjectAnimationMixin on RenderObject {
   double _progress = 0;
