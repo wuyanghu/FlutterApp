@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_demo/memory_example/memory_leak_scale_animiation_page.dart';
-import 'package:flutter_demo/util/scaffold_mixin.dart';
+import 'package:performance_demo/memory/memory_leak_scale_animiation_page.dart';
+import 'package:performance_demo/util/scaffold_mixin.dart';
 
 class MemoryLeakBuildcontextPage extends StatefulWidget {
   static String route = 'MemoryLeakBuildcontextPage';
 
-  const MemoryLeakBuildcontextPage({super.key});
+  const MemoryLeakBuildcontextPage({Key? key}) : super(key: key);
 
   @override
   State<MemoryLeakBuildcontextPage> createState() =>

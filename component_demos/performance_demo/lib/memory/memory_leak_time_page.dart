@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 class MemoryLeakTimePage extends StatefulWidget {
   static String route = 'MemoryLeakTimePage';
 
-  const MemoryLeakTimePage({super.key});
+  const MemoryLeakTimePage({Key? key}) : super(key: key);
 
   @override
   _MemoryLeakTimePageState createState() => _MemoryLeakTimePageState();

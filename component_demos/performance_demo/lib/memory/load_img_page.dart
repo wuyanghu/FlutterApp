@@ -1,11 +1,11 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_demo/util/scaffold_mixin.dart';
+import 'package:performance_demo/util/scaffold_mixin.dart';
 
 class LoadImgPage extends StatefulWidget {
   static String route = 'LoadImgPage';
 
-  const LoadImgPage({super.key});
+  const LoadImgPage({Key? key}): super(key: key);
 
   @override
   State<LoadImgPage> createState() => _LoadImgPageState();
@@ -55,7 +55,7 @@ class _LoadImgPageState extends State<LoadImgPage> {
 
 class CachedNetworkImageWidget extends StatelessWidget {
   final String url;
-  const CachedNetworkImageWidget(this.url, {super.key});
+  const CachedNetworkImageWidget(this.url, {Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -71,7 +71,7 @@ class CachedNetworkImageWidget extends StatelessWidget {
 
 class ImageNetworkWidget extends StatelessWidget {
   final String url;
-  const ImageNetworkWidget(this.url, {super.key});
+  const ImageNetworkWidget(this.url, {Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {

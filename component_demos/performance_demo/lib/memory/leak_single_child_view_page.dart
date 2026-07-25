@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_demo/util/scaffold_mixin.dart';
+import 'package:performance_demo/util/scaffold_mixin.dart';
 
 class LeakSingleChildViewPage extends StatefulWidget {
   static String route = 'LeakSingleChildViewPage';
 
-  const LeakSingleChildViewPage({super.key});
+  const LeakSingleChildViewPage({Key? key,}): super(key: key);
 
   @override
   State<LeakSingleChildViewPage> createState() =>

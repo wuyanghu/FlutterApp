@@ -1,9 +1,5 @@
 import 'package:flutter_demo/%E7%BB%98%E5%88%B6/renderobject_paint/done_widget.dart';
-import 'package:flutter_demo/memory_example/leak_single_child_view_page.dart';
-import 'package:flutter_demo/memory_example/load_img_page.dart';
-import 'package:flutter_demo/memory_example/memory_leak_time_page.dart';
 import 'package:flutter_demo/state_management/provider/shopping.dart';
-import 'package:flutter_demo/memory_example/memory_leak_big_page.dart';
 import 'package:flutter_demo/绘制/renderobject_paint/custom_checkbox_page.dart';
 import 'package:flutter_demo/绘制/custom_paint/custom_paint_page.dart';
 import 'package:flutter_demo/绘制/custom_paint/gradient_circular_progress_indicator_page.dart';
@@ -32,9 +28,6 @@ import 'async_example/future_example.dart';
 import 'async_example/stream_example.dart';
 import 'flutter_实战/WPChapters_screen.dart';
 import 'list_demo/list_page.dart';
-import 'memory_example/memory_leak_buildcontext_page.dart';
-import 'memory_example/memory_leak_file_read_page.dart';
-import 'memory_example/memory_leak_scale_animiation_page.dart';
 import 'slider/symmetric_slider_demo.dart';
 import 'package:leak_detector/leak_detector.dart';
 import 'package:flutter/widgets.dart';
@@ -95,20 +88,7 @@ Map<String, WidgetBuilder> getFlutterDemoRoutes() {
     ScaleAnimationRoute2.route: (BuildContext context) =>
         ScaleAnimationRoute2(),
     CustomHeroAnimation.route: (BuildContext context) => CustomHeroAnimation(),
-    BigMemoryPage.route: (BuildContext context) => BigMemoryPage(),
-    LoadImgPage.route: (BuildContext context) => LoadImgPage(),
-    MemoryLeakTimePage.route: (BuildContext context) => MemoryLeakTimePage(),
-    LeakSingleChildViewPage.route: (BuildContext context) =>
-        LeakSingleChildViewPage(),
-    MemoryLeakBuildcontextPage.route: (BuildContext context) =>
-        MemoryLeakBuildcontextPage(),
-    MemoryLeakScaleAnimationPage.route: (BuildContext context) =>
-        MemoryLeakScaleAnimationPage(),
-    MemoryLeakScrollControllerPage.route: (BuildContext context) =>
-        MemoryLeakScrollControllerPage(),
     VideoPlayerPage.route: (BuildContext context) => VideoPlayerPage(),
-    MemoryLeakFileReadPage.route: (BuildContext context) =>
-        MemoryLeakFileReadPage(),
     StreamExample.route: (BuildContext context) => StreamExample(),
     FutureExample.route: (BuildContext context) => FutureExample(),
     ListPage.route: (BuildContext context) => ListPage(),
@@ -259,18 +239,6 @@ class _FlutterDemoHomePageState extends State<FlutterDemoHomePage> {
               showLeakedInfoListPage(context, infoList);
             });
           }),
-          _buildItem("内存泄漏-大内存", routeName: BigMemoryPage.route),
-          _buildItem("内存泄漏-图片", routeName: LoadImgPage.route),
-          _buildItem("内存泄漏-time", routeName: MemoryLeakTimePage.route),
-          _buildItem("内存泄漏-singleChildView",
-              routeName: LeakSingleChildViewPage.route),
-          _buildItem("内存泄漏-bildContext",
-              routeName: MemoryLeakBuildcontextPage.route),
-          _buildItem("内存泄漏-AnimationController",
-              routeName: MemoryLeakScaleAnimationPage.route),
-          _buildItem("内存泄漏-scrollController no dispose",
-              routeName: MemoryLeakScrollControllerPage.route),
-          _buildItem("内存泄漏-文件分片内存泄漏", routeName: MemoryLeakFileReadPage.route),
           Divider(
             indent: 1,
           ),

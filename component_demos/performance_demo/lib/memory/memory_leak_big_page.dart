@@ -1,11 +1,11 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_demo/util/scaffold_mixin.dart';
+import 'package:performance_demo/util/scaffold_mixin.dart';
 
 class BigMemoryPage extends StatefulWidget {
   static String route = 'BigMemoryPage';
 
-  const BigMemoryPage({super.key});
+  const BigMemoryPage({Key? key}) : super(key: key);
 
   @override
   State<BigMemoryPage> createState() => _BigMemoryPageState();

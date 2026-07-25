@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_demo/util/scaffold_mixin.dart';
+import 'package:performance_demo/util/scaffold_mixin.dart';
 
 class MemoryLeakScaleAnimationPage extends StatefulWidget {
   static String route = 'MemoryLeakScaleAnimationPage';
@@ -19,7 +19,7 @@ class _MemoryLeakScaleAnimationPageState
   late AnimationController controller;
 
   @override
-  initState() {
+  void initState() {
     super.initState();
     controller = AnimationController(
       duration: const Duration(seconds: 2),
@@ -56,7 +56,7 @@ class _MemoryLeakScaleAnimationPageState
   }
 
   @override
-  dispose() {
+  void dispose() {
     //路由销毁时需要释放动画资源
     // controller.dispose();
     super.dispose();
@@ -66,7 +66,7 @@ class _MemoryLeakScaleAnimationPageState
 class MemoryLeakScrollControllerPage extends StatefulWidget {
   static String route = 'MemoryLeakScrollControllerPage';
 
-  const MemoryLeakScrollControllerPage({super.key});
+  const MemoryLeakScrollControllerPage({Key? key}) : super(key: key);
 
   @override
   State<MemoryLeakScrollControllerPage> createState() =>

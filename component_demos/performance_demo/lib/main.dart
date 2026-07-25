@@ -18,6 +18,14 @@ import 'lazy/list_view_builder_page.dart';
 import 'lazy/procedural_generation_page.dart';
 import 'lazy/single_child_scroll_view_page.dart';
 
+import 'memory/leak_single_child_view_page.dart';
+import 'memory/load_img_page.dart';
+import 'memory/memory_leak_big_page.dart';
+import 'memory/memory_leak_buildcontext_page.dart';
+import 'memory/memory_leak_file_read_page.dart';
+import 'memory/memory_leak_scale_animiation_page.dart';
+import 'memory/memory_leak_time_page.dart';
+
 void main() {
   debugProfilePaintsEnabled = true;
   debugProfileLayoutsEnabled = true;
@@ -129,6 +137,19 @@ class PerformanceApp extends StatelessWidget {
         IVBuilderTablePage(),
     ProceduralGenerationPage.routeName: (BuildContext context) =>
         ProceduralGenerationPage(),
+    BigMemoryPage.route: (BuildContext context) => BigMemoryPage(),
+    LoadImgPage.route: (BuildContext context) => LoadImgPage(),
+    MemoryLeakTimePage.route: (BuildContext context) => MemoryLeakTimePage(),
+    LeakSingleChildViewPage.route: (BuildContext context) =>
+        LeakSingleChildViewPage(),
+    MemoryLeakBuildcontextPage.route: (BuildContext context) =>
+        MemoryLeakBuildcontextPage(),
+    MemoryLeakScaleAnimationPage.route: (BuildContext context) =>
+        MemoryLeakScaleAnimationPage(),
+    MemoryLeakScrollControllerPage.route: (BuildContext context) =>
+        MemoryLeakScrollControllerPage(),
+    MemoryLeakFileReadPage.route: (BuildContext context) =>
+        MemoryLeakFileReadPage(),
   };
 }
 
@@ -163,6 +184,14 @@ class _PerformanceHomePageState extends State<PerformanceHomePage> {
       "自定义scrollView，卡顿",
       "dev_tools_demo",
       "dev_tools_demo2",
+      "内存泄漏-大内存",
+      "内存泄漏-图片",
+      "内存泄漏-time",
+      "内存泄漏-singleChildView",
+      "内存泄漏-buildContext",
+      "内存泄漏-AnimationController",
+      "内存泄漏-scrollController",
+      "内存泄漏-文件分片",
     ];
     return Scaffold(
       appBar: widget.title?.isNotEmpty == true
@@ -189,6 +218,38 @@ class _PerformanceHomePageState extends State<PerformanceHomePage> {
                   pushPage(WrappedListsPage());
                 } else if (index == 5) {
                   pushPage(SliversPage());
+                } else if (index == 6) {
+                  pushPage(BigMemoryPage());
+                } else if (index == 7) {
+                  pushPage(LoadImgPage());
+                } else if (index == 8) {
+                  pushPage(MemoryLeakTimePage());
+                } else if (index == 9) {
+                  pushPage(LeakSingleChildViewPage());
+                } else if (index == 10) {
+                  pushPage(MemoryLeakBuildcontextPage());
+                } else if (index == 11) {
+                  pushPage(MemoryLeakScaleAnimationPage());
+                } else if (index == 12) {
+                  pushPage(MemoryLeakScrollControllerPage());
+                } else if (index == 13) {
+                  pushPage(MemoryLeakFileReadPage());
+                } else if (index == 6) {
+                  pushPage(BigMemoryPage());
+                } else if (index == 7) {
+                  pushPage(LoadImgPage());
+                } else if (index == 8) {
+                  pushPage(MemoryLeakTimePage());
+                } else if (index == 9) {
+                  pushPage(LeakSingleChildViewPage());
+                } else if (index == 10) {
+                  pushPage(MemoryLeakBuildcontextPage());
+                } else if (index == 11) {
+                  pushPage(MemoryLeakScaleAnimationPage());
+                } else if (index == 12) {
+                  pushPage(MemoryLeakScrollControllerPage());
+                } else if (index == 13) {
+                  pushPage(MemoryLeakFileReadPage());
                 }
               },
               child: Row(
