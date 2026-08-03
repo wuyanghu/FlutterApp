@@ -31,13 +31,34 @@ void main() async {
     await SentryFlutter.init((options) {
       options.dsn =
           'https://06005edd867f982d76a48de50f1d6cc7@o4509348600741888.ingest.us.sentry.io/4509348760322048';
-      options.tracesSampleRate = 1.0;
-      options.profilesSampleRate = 1.0;
-      options.sendDefaultPii = true;
-      options.debug = kDebugMode;
-      options.attachViewHierarchy = true;
 
-      options.enableTimeToFullDisplayTracing = true;
+      // ── 基础配置 ──
+      options.tracesSampleRate = 1.0; // 性能追踪采样率（1.0 = 100%）
+      options.profilesSampleRate = 1.0; // 性能分析采样率
+      options.sendDefaultPii = true; // 发送默认 PII（用户 IP、设备信息等）
+      options.debug = kDebugMode; // Debug 模式下输出 SDK 日志
+
+      // ── 错误上下文增强 ──
+      options.attachViewHierarchy = true; // 附加视图层级树（ASCII）到错误事件
+      options.attachScreenshot = true; // 自动附加截图到错误事件
+
+      // ── Mobile Vitals（帧率 & 启动追踪）──
+      options.enableTimeToFullDisplayTracing = true; // 追踪首屏渲染时间（TTID）
+      // enableFramesTracking 默认为 true，自动追踪慢帧/冻结帧/帧延迟
+      // enableAutoPerformanceTracing 默认为 true，自动追踪冷/热启动
+
+      // ── 稳定性监控 ──
+      // anrEnabled 默认为 true（Android ANR 检测，主线程阻塞 >5s）
+      // enableAppHangTracking 默认为 true（iOS App Hang 检测，主线程阻塞 >2s）
+      // enableWatchdogTerminationTracking 默认为 true（iOS OOM 追踪）
+
+      // ── Session Replay（会话回放）──
+      options.replay.sessionSampleRate = 0.1; // 10% 的会话录制回放
+      options.replay.onErrorSampleRate = 1.0; // 发生错误时 100% 附带 30s 回放
+
+      // ── 用户交互追踪（SentryWidget 已自动包裹 SentryUserInteractionWidget）──
+      // enableUserInteractionTracing 默认为 true，自动追踪点击/长按
+      // enableUserInteractionBreadcrumbs 默认为 true，记录交互面包屑
     }, appRunner: () {
       SentryWidgetsFlutterBinding.ensureInitialized();
       return runApp(SentryWidget(
