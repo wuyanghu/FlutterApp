@@ -4,12 +4,13 @@ import 'link_util.dart';
 
 // 739. 每日温度
 List<int> dailyTemperatures(List<int> temperatures) {
-  List<int> stack = [];
-  List<int> ans = List.filled(temperatures.length, 0);
-  for (int i = 0; i < temperatures.length; i++) {
-    while (stack.isNotEmpty && temperatures[stack.last] < temperatures[i]) {
-      int index = stack.removeLast();
-      ans[index] = i - index;
+  var ans = List.filled(temperatures.length, 0);
+  List<int> stack = [];//保存还未找到“下一个更高温度”的日期索引
+
+  for (int i = 0;i<temperatures.length;i++) {
+    while(stack.isNotEmpty && temperatures[stack.last] < temperatures[i]) {
+      final last = stack.removeLast();
+      ans[last] = i-last;
     }
     stack.add(i);
   }
@@ -82,6 +83,7 @@ String removeKdigits(String num, int k) {
 class MonotonousStackLeetcode implements ModulesMain {
   @override
   void main() {
+
     // print(dailyTemperatures([73, 74, 75, 71, 69, 72, 76, 73]));
     // print(dailyTemperatures([30, 40, 50, 60]));
     // print(dailyTemperatures([30, 60, 90]));

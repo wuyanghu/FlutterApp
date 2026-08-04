@@ -28,7 +28,7 @@ class EventLoop {
     //实例2:
     // f12 f11
     // f1
-    // f10 //() => null 没有包含任何异步操作（如 await 或 Future.delayed），所以 Future 会同步地立即完成，并立即触发 then 回调。
+    // f10 //() => null then 的任务是会加到微任务队列中。
     // f2 f3 f5 f4
     // f6 f9
     // f7 f8 //Future()是重新创建一个

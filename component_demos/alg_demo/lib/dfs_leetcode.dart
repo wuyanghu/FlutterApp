@@ -9,9 +9,11 @@ List<String> generateParenthesis(int n) {
       return;
     }
 
+    //必须先有左括号，且左括号最多只能n个
     if (l < n) {
       dfs(str + "(", l + 1, r);
     }
+    //右括号的限制
     if (r < l) {
       dfs(str + ")", l, r + 1);
     }
@@ -20,10 +22,6 @@ List<String> generateParenthesis(int n) {
   dfs('', 0, 0);
   return ans;
 }
-
-// List<String> letterCombinations(String digits) {
-//
-// }
 
 //46.全排列
 List<List<int>> permute(List<int> nums) {
@@ -277,19 +275,25 @@ class DfsLeetcode implements ModulesMain {
 
   @override
   void main() {
+    print("算法");
+
     // print(generateParenthesis(1));
     // print(generateParenthesis(2));
     // print(generateParenthesis(3));
 
+    // 全排列
     // print(permute([1, 2, 3]));
     // print(permute([0, 1]));
 
-    print(permuteUnique([1, 1, 2]));
+    // 全排列 重复元素
+    // print(permuteUnique([1, 1, 2]));
 
     // print(combine(4, 2));
     // print(combine(1, 1));
 
+    // 子集
     // print(subsets([1, 2, 3]));
+    // 子集 重复元素
     // print(subsetsWithDup([1, 2, 2]));
 
     // print(letterCombinations("23"));
@@ -299,7 +303,7 @@ class DfsLeetcode implements ModulesMain {
     // print(combinationSum([2, 3, 6, 7], 7));
     // print(combinationSum([2, 3, 5], 8));
 
-    print(combinationSum2([10, 1, 2, 7, 6, 1, 5], 8));
-    print(combinationSum2([2, 5, 2, 1, 2], 5));
+    // print(combinationSum2([10, 1, 2, 7, 6, 1, 5], 8));
+    // print(combinationSum2([2, 5, 2, 1, 2], 5));
   }
 }

@@ -16,9 +16,42 @@ import 'package:flutter_demo/main.dart';
 
 import 'MyApp/CircleOfFriends/circle_page.dart';
 
+/// 初始化内存泄漏追踪（仅 Debug/Profile 模式生效）
+void _initLeakTracking() {
+  assert(() {
+    LeakTracking.start(
+        config: LeakTrackingConfig(
+      stdoutLeaks: true,
+      checkPeriod: const Duration(seconds: 3),
+      numberOfGcCycles: 3,
+      maxRequestsForRetainingPath: 5,
+      onLeaks: (summary) async {
+        final leaks = await LeakTracking.collectLeaks();
+        final counts = <String, int>{};
+        for (final leak in leaks.notGCed) {
+          counts[leak.trackedClass] = (counts[leak.trackedClass] ?? 0) + 1;
+        }
+        final top = counts.entries.toList()
+          ..sort((a, b) => b.value.compareTo(a.value));
+        print('=== not GCed top10 ===');
+        top.take(10).forEach((e) => print('  ${e.key}: ${e.value}'));
+      },
+    ));
+    // 监听 Flutter 框架的内存分配事件（State、Controller 等自动注册）
+    FlutterMemoryAllocations.instance.addListener(
+      (event) => LeakTracking.dispatchObjectEvent(event.toMap()),
+    );
+    debugPrint('✅ leak_tracker 已启动（Debug 模式）');
+    return true;
+  }());
+}
+
 void main() async {
   // 将 debugPrint 指定为空的执行体, 所以它什么也不做
   debugPrint = (String? message, {int? wrapWidth}) {};
+
+  // ── 内存泄漏追踪（Debug 模式自动启用）──
+  _initLeakTracking();
 
   // await SentryFlutter.init(
   //       (options) {
@@ -103,9 +136,7 @@ class _MyApp extends State with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this); // 注册监听器
 
-    // LeakTracking.start();
-    // print('Hello, world!');
-    // LeakTracking.stop();
+    // LeakTracking 已在 main() 入口处全局启动，无需重复调用
 
     loadData();
     LoginShare.getInstance().logOut(() {

@@ -61,6 +61,9 @@ dependencies:
   date_format: 2.0.9
   provider: 6.1.5
 
+  # ── 内存泄漏检测（仅 Debug/Profile 生效）──
+  leak_tracker: ^11.0.2
+
 dependency_overrides:
   cupertino_icons: ^1.0.8
   font_awesome_flutter: 11.0.0
@@ -106,6 +109,7 @@ flutter_intl:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  leak_tracker_flutter_testing: ^3.0.10
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 # The following section is specific to Flutter.

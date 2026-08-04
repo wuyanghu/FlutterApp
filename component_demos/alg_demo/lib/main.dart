@@ -47,9 +47,9 @@ class _MyHomePageState extends State<MyHomePage> {
 
   void _incrementCounter() {
     // GreedLeetcode().main();
-    LinkLeetcode().main();
+    // LinkLeetcode().main();
     // MonotonousStackLeetcode().main();
-    // DfsLeetcode().main();
+    DfsLeetcode().main();
     // DoublePointerLeetcode().main();
     // SlidingWindowLeetcode().main();
     // SortLeetcode().main();
