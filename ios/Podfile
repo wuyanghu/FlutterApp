@@ -1,5 +1,5 @@
-# Uncomment this line to define a global platform for your project
- platform :ios, '13.0'
+# SwiftStudy 用了 @Observable（iOS 17），Runner 的最低版本跟着提到 17
+ platform :ios, '17.0'
 
 # CocoaPods analytics sends network stats synchronously affecting flutter build latency.
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'
@@ -32,6 +32,10 @@ target 'Runner' do
   use_modular_headers!
 
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  # SwiftStudy 的界面和面试题代码，源码在 ios/SwiftStudyNative。
+  # 用本地 pod 是为了不用把 33 个文件逐个加进 Runner.xcodeproj。
+  pod 'SwiftStudyNative', :path => 'SwiftStudyNative'
 end
 
 post_install do |installer|

@@ -13,24 +13,982 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6ee1ac08-7d97-4738-ae9f-d2a1444300ed" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/_update_doc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/LeftDrawer.dart-20261108-0934-首页入口调整前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/MenuView-20261115-1530-加图片内存入口前.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/README.md-20261108-0851-weather迁移前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/README.md-20261108-0924-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/README.md-20261108-0934-首页入口调整前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/app_router.dart-20261108-0851-weather迁移前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/app_router.dart-20261108-0924-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/demo_list.dart-20261107-1402-路由重构前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/index-20261117-0845-改状态恢复入口前.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/index.dart-20261108-0851-weather迁移前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/index.dart-20261108-0924-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/index.dart-20261108-0934-首页入口调整前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/index.dart-20261116-1653-加视频池demo入口前.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/title_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/range_slider_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/FFI/ffi_log_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/NativePage/native_page_channel.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Tabbar/my_home_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WPChapters_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/index.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/log_core_ffi/log_core_ffi.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/log_core_ffi/log_core_ffi_bindings_generated.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/widgets/demo_list.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/generated/intl/messages_all.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/generated/intl/messages_en.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/generated/l10n.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/generated_plugin_registrant.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/l10n/intl_en.arb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/router/app_router.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/router/unknown_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/app/home_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/cancel_signal.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/errors/app_exception.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/errors/error_reporter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/network/api_client.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/theme/app_theme.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/utils/formatters.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/utils/json.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/core/widgets/status_views.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/data/open_meteo_dto.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/data/open_meteo_repository.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/domain/place.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/domain/place_kind.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/domain/weather_code.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/domain/weather_models.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/domain/weather_repository.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/providers/di_providers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/providers/search_providers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/providers/selected_place_provider.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/providers/weather_providers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/widgets/search_section.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/widgets/weather_cards.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/widgets/weather_icon.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/widgets/weather_section.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/features/weather/presentation/widgets/weather_status_views.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/weather_app/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/main.dart-20261107-1402-路由重构前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/page_restore-main-20261117-0845-去入口前.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/pubspec.yaml-20261107-1402-路由重构前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/pubspec.yaml-20261108-0851-weather迁移前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/refresh.dart-20261108-0901-Dart3适配前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/router_test.dart-20261108-0851-weather迁移前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/router_test.dart-20261108-0924-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/weather_entry.dart-20261108-0925-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/weather_entry_test.dart-20261108-0924-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.workbuddy/backups/weather_entry_test.dart-20261108-0925-改为直跳HomeScreen前" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/AppearanceProbe/AppearanceProbeDemo.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/Bluetooth/BLECentralController.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/Bluetooth/BLEDemoView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/Bluetooth/BLEPeripheralController.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/Bluetooth/BLEProtocol.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/AbstractFactory/AbstractHuman.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/AbstractFactory/AbstractHumanFactory.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/AbstractFactory/NvWaMain2.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Adapter/AdapterMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Adapter/OuterUserInfoAdapter.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Adapter/OuterUserSwift.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Bridge/BridgeMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Bridge/Colors.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Bridge/Crop/Crop.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Bridge/Graphing.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Bridge/Product/BridgeProduct.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Builder/BuilderMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Builder/CarBuilder.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Builder/CarModel.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Builder/Director.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Combine/CombineCrop.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Combine/CombineMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Combine/ICombineCrop.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Command/Command.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Command/CommandMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Command/CommandWorkGroup.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Command/Invoker.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Decoration/Decorator.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Decoration/DrcorationMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Decoration/SchoolReport.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Delegate/GamePlayer.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Facade/Facade.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Facade/FacadeMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Facade/ModenPostOffice.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Factory/Human.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Factory/HumanFactory.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Factory/NvWaMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Flyweight/Flyweight.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Flyweight/FlyweightMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Interpreter/Calculator.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Interpreter/Expression.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Interpreter/InterpreterMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Mediator/AbstractColleague.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Mediator/AbstractMediator.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Mediator/MediatorMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Memo/Boy.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Memo/Memento.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Memo/MemoMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Observer/HanFeiZi.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Observer/Observer.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Observer/ObserverMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Prototype/Prototype.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Prototype/PrototypeMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Response/Handler.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Response/ResponseMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Response/Women.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/State/State.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/State/StateContext.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/State/StateMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Strategy/Strategy.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Strategy/StrategyContext.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Strategy/StrategyMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Template/HummerModel.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Template/TemplateMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Visitor/Employee.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Visitor/Visitor.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPattern/Visitor/VisitorMain.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/DesignPatternMenuView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/EncryptedAPIDemoView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Codable/Q02_DecodableOptionalEnum.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/ConcurrencyLabView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/CT01_AwaitSuspends.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/CT02_SerialVsParallel.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/CT03_UnstructuredTask.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/CT04_StructuredAsyncLet.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/CT05_CooperativeCancel.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/CT06_ContinuationBridge.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Lab/LabTrace.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Q07_AsyncActorCounter.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Q12_TaskVsDetached.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Concurrency/Q14_ActorReentrancy.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/ErrorHandling/Q08_ResultErrorHandling.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q04_GenericStack.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q05_PropertyWrapper.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q06_ProtocolTypeErasure.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q09_HashableEquatable.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q10_HigherOrderFunctions.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q11_EnumAssociatedValues.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q15_LRUCache.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q16_LFUCache.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q18_MutatingInout.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Language/Q19_SendableTransfer.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Memory/Q01_ValueReferenceType.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Memory/Q03_EscapingClosureRetainCycle.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/Memory/ThumbnailMemoryBenchView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/Q17_HTTPDNS.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/网络下载框架/DLExecuting.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/网络下载框架/DLManager.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/网络下载框架/DLScheduler.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/网络下载框架/DLStore.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/网络下载框架/DLTask.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/InterviewQuestions/SystemDesign/网络下载框架/Q13_NetworkDownloadFramework.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/MarketQuoteDemoView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/MarketQuoteFeed.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/PerfMonitor.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/QuoteStore.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/UIKit/QuoteCell.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/UIKit/QuoteListViewController.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MarketQuotes/UIKit/UIKitQuoteDemo.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/MenuView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/ProductShopView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/StateVsStateObjectDemo.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/SwiftStudyEntry.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/Sources/UIComponentsDemoView.swift" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/SwiftStudyNative/SwiftStudyNative.podspec" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/app_theme.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/custom_drawer/drawer_user_controller.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/custom_drawer/home_drawer.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/design_course/category_list_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/design_course/course_info_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/design_course/design_course_app_theme.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/design_course/home_design_course.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/design_course/models/category.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/design_course/popular_course_list_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/feedback_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/bottom_navigation_view/bottom_bar_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/fintness_app_theme.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/fitness_app_home_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/models/meals_list_data.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/models/tab_icon_data.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/my_diary/meals_list_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/my_diary/my_diary_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/my_diary/water_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/traning/training_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/area_list_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/body_measurement.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/glass_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/mediterranesn_diet_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/running_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/title_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/wave_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/fitness_app/ui_view/workout_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/help_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/home_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/calendar_popup_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/custom_calendar.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/filters_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/hotel_app_theme.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/hotel_home_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/hotel_list_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/model/hotel_list_data.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/model/popular_filter_list.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/range_slider_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/hotel_booking/slider_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/invite_friend_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/main_3.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/model/homelist.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/best_ui/navigation_home_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/array_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/dfs_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/double_pointer_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/greed_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/link_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/link_util.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/monotonous_stack_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/sliding_window_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/alg/sort_leetcode.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/feed_controller.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/feed_demo_main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/feed_models.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/feed_repository.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/ui/feed_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/ui/post_card.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/feed_demo/ui/video_tile.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/after_layout.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/custom_hero_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/custom_route_animation.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/flutter_hero_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/scale_animation1_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/scale_animation2_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/scale_animation_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/animations/stagger_animation_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/async_example/future_example.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/async_example/stream_example.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/model/wp_chapter_model.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp2_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp3_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp4_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp5_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp6_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp7_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp8_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp9_chapter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/flutter_in_action/wp_chapters_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/list_demo/list_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/painting/custom_paint/custom_paint_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/painting/custom_paint/gradient_circular_progress_indicator_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/painting/custom_paint/turn_box_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/painting/renderobject_paint/custom_checkbox_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/painting/renderobject_paint/done_widget.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/slider/symmetric_slider_demo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/soluation.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/bloc/bloc_demo_bloc.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/bloc/bloc_demo_event.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/bloc/bloc_demo_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/bloc/bloc_demo_state.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/bloc/bloc_example.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/getx/get_logic.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/getx/get_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/getx/get_state.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/inherited_widget/share_data_widget.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/provider/provider_demo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/provider/share_provider_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/provider/shopping.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/provider/shopping_provider.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/riverpod/counter_provider.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/state_management/riverpod/riverpod_demo_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/switch/custom_switch.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/switch/switch_demo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/tab_demo/tab_demo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/util/scaffold_mixin.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/util/util.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/flutter_demo/video_player.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/gc_jank/gc_jank_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/index.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/layout_boundary/layout_boundary_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/layout_boundary/layout_stats.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/layout_boundary/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/layout_boundary/probe_box.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/leak_detector.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_analyzer.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_data.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_data_store.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_detector.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_detector_task.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_navigator_observer.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_record_handler.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_sqlite_store.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/leak_state_mixin.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/view/bottom_popup_card.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/view/leak_preview_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/view/popup_window.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/leak_detector/src/vm_service_utils.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/log_core_ffi/log_core_ffi.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/log_core_ffi/log_core_ffi_bindings_generated.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/page_restore/page_restore_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/dev_tools_demo/commons.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/dev_tools_demo/screens/screens.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/dev_tools_demo/screens/shrinklists.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/dev_tools_demo/screens/slivers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/cloud.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/constants.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/fire.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/grass.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/helpers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/iv_builder_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/iv_builder_table_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/iv_builderless_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/iv_slow_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/layer.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/lazy_main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/list_view_builder_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/map_data.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/marty.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/planet.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/procedural_generation_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/rive_asset.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/single_child_scroll_view_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/star.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/star_close.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/table_builder.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/ufo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/lazy/wave.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/leak_single_child_view_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/load_img_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/memory_leak_big_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/memory_leak_buildcontext_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/memory_leak_file_read_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/memory_leak_scale_animiation_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/memory/memory_leak_time_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/performance/custom_painter_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/performance/custom_single_scroll_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/performance/time_consuming_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/performance/util/scaffold_mixin.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/video_pool/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/demos/widgets/demo_list.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/circle_of_friends/circle_model.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/circle_of_friends/circle_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/ffi/ffi_log_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/help/network/network.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/help/network/request.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/help/network/util.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/left_drawer/left_drawer.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/login/login.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/login/login_share.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/media/bumble_bee_remote_video.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/media/pre_photo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/mine/load/refresh.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/mine/mine_info_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/mine/mine_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/mine/model/mine_model.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/mine/setting_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/mixin_extends.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/native_page/native_page_channel.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/tabbar/my_home_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/my_app/thinking/thinking.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/router/app_router.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/router/unknown_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/app/home_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/cancel_signal.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/errors/app_exception.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/errors/error_reporter.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/network/api_client.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/theme/app_theme.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/utils/formatters.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/utils/json.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/core/widgets/status_views.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/data/open_meteo_dto.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/data/open_meteo_repository.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/domain/place.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/domain/place_kind.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/domain/weather_code.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/domain/weather_models.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/domain/weather_repository.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/providers/di_providers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/providers/search_providers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/providers/selected_place_provider.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/providers/weather_providers.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/widgets/search_section.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/widgets/weather_cards.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/widgets/weather_icon.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/widgets/weather_section.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/features/weather/presentation/widgets/weather_status_views.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/weather_app/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/native/log_core_ffi/CMakeLists.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/native/log_core_ffi/log_core_ffi.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/native/log_core_ffi/log_core_ffi.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/home_tab_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/layout_boundary_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/leak_observer_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/router_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/architecture_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/core/api_client_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/features/home_flow_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/features/open_meteo_repository_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/features/place_kind_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/features/search_controller_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/features/weather_cards_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_app/helpers/fixtures.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/weather_home_test.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/ios/Flutter/AppFrameworkInfo.plist" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/project.pbxproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/AppDelegate.swift" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/AppDelegate.swift" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Info.plist" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Info.plist" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/dfs_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/lib/dfs_leetcode.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/lib/main.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/monotonous_stack_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/lib/monotonous_stack_leetcode.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/alg_demo/pubspec.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/util/util.dart" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/flutter_demo/lib/util/util.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_scale_animiation_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_scale_animiation_page.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ios/Flutter/ephemeral/flutter_native_integration.env" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Flutter/ephemeral/flutter_native_integration.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jsons/Circle.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/Circle.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jsons/circle1.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/circle1.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jsons/user.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/user.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_update_doc.py" beforeDir="false" afterPath="$PROJECT_DIR$/tool/_update_doc.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/cloud.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/cloud.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fire.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/fire.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/grass.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/grass.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/marty_transparent.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/marty_transparent.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/marty_v6.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/marty_v6.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/planet.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/planet.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/star.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/star.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/star_close.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/star_close.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ufo.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/ufo.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/wave.riv" beforeDir="false" afterPath="$PROJECT_DIR$/assets/demos/performance/wave.riv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/.fvm/flutter_sdk" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/.fvm/fvm_config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/.fvmrc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/.metadata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/analysis_options.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/java/com/company/wupeng/flutter_demo/flutter_demo/MainActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/drawable-v21/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/drawable/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/mipmap-hdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/mipmap-mdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/values-night/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/app/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/android/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Flutter/Debug.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Flutter/Release.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/AppDelegate.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Base.lproj/LaunchScreen.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Base.lproj/Main.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Info.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/ios/Runner/Runner-Bridging-Header.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/array_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/array_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/dfs_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/dfs_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/double_pointer_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/double_pointer_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/greed_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/greed_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/link_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/link_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/link_util.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/link_util.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/monotonous_stack_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/monotonous_stack_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/sliding_window_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/sliding_window_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/lib/sort_leetcode.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/alg/sort_leetcode.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/pubspec.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/pubspec.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/alg_demo/test/widget_test.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/.fvm/flutter_sdk" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/.fvm/fvm_config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/.fvmrc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/.metadata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/analysis_options.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/kotlin/com/example/demo/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/drawable-v21/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/drawable/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/mipmap-hdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/mipmap-mdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/values-night/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/app/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/android/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/build.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/tool/flutter_demo_codegen/build.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/devtools_options.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Flutter/Debug.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Flutter/Release.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Podfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Podfile.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/AppDelegate.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Base.lproj/LaunchScreen.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Base.lproj/Main.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Info.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/Runner/Runner-Bridging-Header.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/ios/RunnerTests/RunnerTests.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/after_layout.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/after_layout.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/custom_hero_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/custom_hero_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/custom_route_animation.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/custom_route_animation.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/flutter_hero_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/flutter_hero_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/scale_animation1_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/scale_animation1_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/scale_animation2_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/scale_animation2_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/scale_animation_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/scale_animation_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/animations/stagger_animation_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/animations/stagger_animation_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/async_example/future_example.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/async_example/future_example.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/async_example/stream_example.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/async_example/stream_example.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/build.dart" beforeDir="false" afterPath="$PROJECT_DIR$/tool/flutter_demo_codegen/build.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/Model/WPChapterModel.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/Model/WPChapterModel.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP2Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP2Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP3Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP3Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP4Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP4Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP5Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP5Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP6Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP6Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP7Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP7Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP8Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP8Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WP9Chapter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/flutter_实战/WP9Chapter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/flutter_实战/WPChapters_screen.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/gen/TestGenerator.dart" beforeDir="false" afterPath="$PROJECT_DIR$/tool/flutter_demo_codegen/gen/TestGenerator.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/gen/TestMetadata.dart" beforeDir="false" afterPath="$PROJECT_DIR$/tool/flutter_demo_codegen/gen/TestMetadata.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/list_demo/list_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/list_demo/list_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/main.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/slider/symmetric_slider_demo.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/slider/symmetric_slider_demo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/soluation.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/soluation.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/bloc/bloc_demo_bloc.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/bloc/bloc_demo_bloc.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/bloc/bloc_demo_event.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/bloc/bloc_demo_event.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/bloc/bloc_demo_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/bloc/bloc_demo_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/bloc/bloc_demo_state.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/bloc/bloc_demo_state.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/bloc/bloc_example.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/bloc/bloc_example.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/getx/get_logic.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/getx/get_logic.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/getx/get_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/getx/get_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/getx/get_state.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/getx/get_state.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/inherited_widget/share_data_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/inherited_widget/share_data_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/provider/provider_demo.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/provider/provider_demo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/provider/share_provider_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/provider/share_provider_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/provider/shopping.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/provider/shopping.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/provider/shopping_provider.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/provider/shopping_provider.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/riverpod/counter_provider.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/riverpod/counter_provider.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/state_management/riverpod/riverpod_demo_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/state_management/riverpod/riverpod_demo_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/switch/custom_switch.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/switch/custom_switch.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/switch/switch_demo.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/switch/switch_demo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/tab_demo/tab_demo.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/tab_demo/tab_demo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/util/scaffold_mixin.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/util/scaffold_mixin.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/util/util.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/util/util.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/video_player.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/video_player.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/绘制/custom_paint/custom_paint_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/绘制/custom_paint/custom_paint_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/绘制/custom_paint/gradient_circular_progress_indicator_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/绘制/custom_paint/gradient_circular_progress_indicator_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/绘制/custom_paint/turn_box_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/绘制/custom_paint/turn_box_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/绘制/renderobject_paint/custom_checkbox_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/绘制/renderobject_paint/custom_checkbox_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/lib/绘制/renderobject_paint/done_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/flutter_demo/绘制/renderobject_paint/done_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/pubspec.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/pubspec.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/flutter_demo/test/widget_test.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/CHANGELOG.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/README_zh-CN.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/android/src/main/kotlin/com/ljk/leak_detector/LeakDetectorPlugin.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/coverage/lcov.info" beforeDir="false" afterPath="$PROJECT_DIR$/lib/my_app/thinking/thinking_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/kotlin/com/ljk/leak_detector_example/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/drawable-v21/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/drawable/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/mipmap-hdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/mipmap-mdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/values-night/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/app/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/android/settings_aar.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/Debug.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/Generated.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/Release.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/ephemeral/flutter_lldb_helper.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/ephemeral/flutter_lldbinit" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Flutter/flutter_export_environment.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Podfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Podfile.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/AppDelegate.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Base.lproj/LaunchScreen.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Base.lproj/Main.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/GeneratedPluginRegistrant.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/GeneratedPluginRegistrant.m" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Info.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/ios/Runner/Runner-Bridging-Header.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/lib/main.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Flutter/Flutter-Debug.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Flutter/Flutter-Release.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Flutter/GeneratedPluginRegistrant.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Flutter/ephemeral/Flutter-Generated.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Flutter/ephemeral/flutter_export_environment.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Podfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Podfile.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/AppDelegate.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Base.lproj/MainMenu.xib" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Configs/AppInfo.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Configs/Debug.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Configs/Release.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Configs/Warnings.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/DebugProfile.entitlements" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Info.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/MainFlutterWindow.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/macos/Runner/Release.entitlements" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/pubspec.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/pubspec.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/example/test/widget_test.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/ios/Classes/LeakDetectorPlugin.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/ios/Classes/LeakDetectorPlugin.m" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/ios/Classes/SwiftLeakDetectorPlugin.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/ios/leak_detector.podspec" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/leak_detector.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/leak_detector.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/leak_detector.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_analyzer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_analyzer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_data.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_data.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_data_store.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_data_store.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_detector.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_detector.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_detector_task.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_detector_task.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_navigator_observer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_navigator_observer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_record_handler.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_record_handler.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_sqlite_store.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_sqlite_store.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/leak_state_mixin.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/leak_state_mixin.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/view/bottom_popup_card.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/view/bottom_popup_card.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/view/leak_preview_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/view/leak_preview_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/view/popup_window.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/view/popup_window.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/lib/src/vm_service_utils.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/leak_detector/src/vm_service_utils.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/macos/Classes/LeakDetectorPlugin.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/macos/leak_detector.podspec" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/pubspec.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/pubspec.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/leak_detector/test/leak_detector_test.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/.fvm/flutter_sdk" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/.fvm/fvm_config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/.metadata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/analysis_options.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/kotlin/com/example/performance_demo/MainActivity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/drawable-v21/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/drawable/launch_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/mipmap-hdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/mipmap-mdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/values-night/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/app/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/android/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/cloud.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/fire.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/grass.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/marty_transparent.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/marty_v6.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/planet.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/star.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/star_close.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/ufo.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/assets/wave.riv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Flutter/Debug.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Flutter/Release.xcconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Podfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Podfile.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/AppDelegate.swift" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Base.lproj/LaunchScreen.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Base.lproj/Main.storyboard" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Info.plist" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/ios/Runner/Runner-Bridging-Header.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/dev_tools_demo/commons.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/dev_tools_demo/commons.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/dev_tools_demo/screens/screens.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/dev_tools_demo/screens/screens.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/dev_tools_demo/screens/shrinklists.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/dev_tools_demo/screens/shrinklists.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/dev_tools_demo/screens/slivers.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/dev_tools_demo/screens/slivers.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/cloud.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/cloud.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/constants.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/constants.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/fire.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/fire.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/grass.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/grass.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/helpers.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/helpers.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/iv_builder_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/iv_builder_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/iv_builder_table_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/iv_builder_table_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/iv_builderless_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/iv_builderless_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/iv_slow_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/iv_slow_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/layer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/layer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/lazy_main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/lazy_main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/list_view_builder_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/list_view_builder_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/map_data.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/map_data.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/marty.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/marty.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/planet.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/planet.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/procedural_generation_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/procedural_generation_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/rive_asset.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/rive_asset.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/single_child_scroll_view_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/single_child_scroll_view_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/star.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/star.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/star_close.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/star_close.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/table_builder.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/table_builder.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/ufo.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/ufo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/lazy/wave.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/lazy/wave.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/main.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/leak_single_child_view_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/leak_single_child_view_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/load_img_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/load_img_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_big_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/memory_leak_big_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_buildcontext_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/memory_leak_buildcontext_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_file_read_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/memory_leak_file_read_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_scale_animiation_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/memory_leak_scale_animiation_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/memory/memory_leak_time_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/memory/memory_leak_time_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/performance/custom_painter_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/performance/custom_painter_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/performance/custom_single_scroll_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/performance/custom_single_scroll_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/performance/time_consuming_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/performance/time_consuming_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/lib/util/scaffold_mixin.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/demos/performance/util/scaffold_mixin.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/pubspec.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/pubspec.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/component_demos/performance_demo/test/widget_test.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/flutterapp.iml" beforeDir="false" afterPath="$PROJECT_DIR$/flutterapp.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Podfile" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Podfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Podfile.lock" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Podfile.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner.xcodeproj/project.pbxproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner/AppDelegate.swift" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/AppDelegate.swift" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner/Info.plist" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/Info.plist" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/app_theme.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/app_theme.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/custom_drawer/drawer_user_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/custom_drawer/drawer_user_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/custom_drawer/home_drawer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/custom_drawer/home_drawer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/design_course/category_list_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/design_course/category_list_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/design_course/course_info_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/design_course/course_info_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/design_course/design_course_app_theme.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/design_course/design_course_app_theme.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/design_course/home_design_course.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/design_course/home_design_course.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/design_course/models/category.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/design_course/models/category.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/design_course/popular_course_list_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/design_course/popular_course_list_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/feedback_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/feedback_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/bottom_navigation_view/bottom_bar_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/bottom_navigation_view/bottom_bar_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/fintness_app_theme.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/fintness_app_theme.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/fitness_app_home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/fitness_app_home_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/models/meals_list_data.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/models/meals_list_data.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/models/tabIcon_data.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/models/tabIcon_data.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/my_diary/meals_list_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/my_diary/meals_list_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/my_diary/my_diary_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/my_diary/my_diary_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/my_diary/water_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/my_diary/water_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/traning/training_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/traning/training_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/area_list_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/area_list_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/body_measurement.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/body_measurement.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/glass_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/glass_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/mediterranesn_diet_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/mediterranesn_diet_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/running_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/running_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/title_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/title_view.dart-20261108-0901-Dart3适配前" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/wave_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/wave_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/fitness_app/ui_view/workout_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/fitness_app/ui_view/workout_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/help_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/help_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/home_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/calendar_popup_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/calendar_popup_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/custom_calendar.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/custom_calendar.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/filters_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/filters_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/hotel_app_theme.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/hotel_app_theme.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/hotel_home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/hotel_home_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/hotel_list_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/hotel_list_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/model/hotel_list_data.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/model/hotel_list_data.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/model/popular_filter_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/model/popular_filter_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/range_slider_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/range_slider_view.dart-20261108-0901-Dart3适配前" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/hotel_booking/slider_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/hotel_booking/slider_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/invite_friend_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/invite_friend_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/main_3.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/main_3.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/model/homelist.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/model/homelist.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/BestUI/navigation_home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/BestUI/navigation_home_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/CircleOfFriends/circle_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/CircleOfFriends/circle_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/CircleOfFriends/circle_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/CircleOfFriends/circle_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Help/Network/NetWork.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Help/Network/NetWork.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Help/Network/Request.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Help/Network/Request.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Help/Network/Util.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Help/Network/Util.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/LeftDrawer/LeftDrawer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/LeftDrawer/LeftDrawer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Login/Login.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Login/Login.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Login/LoginShare.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Login/LoginShare.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Media/BumbleBeeRemoteVideo.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Media/BumbleBeeRemoteVideo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Media/PrePhoto.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Media/PrePhoto.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Mine/Load/refresh.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Mine/Load/refresh.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Mine/mine_info_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Mine/mine_info_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Mine/mine_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Mine/mine_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Mine/model/mine_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Mine/model/mine_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Mine/setting_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Mine/setting_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/MixinExtends.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/MixinExtends.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Tabbar/my_home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/my_home_page.dart-20261108-0934-首页入口调整前" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Thinking/Thinking.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Thinking/Thinking.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyApp/Thinking/ThinkingModel.dart" beforeDir="false" afterPath="$PROJECT_DIR$/.workbuddy/backups/lib-20261108-rename前/MyApp/Thinking/ThinkingModel.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/celebrity.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/celebrity.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/coming_soon.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/coming_soon.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/comments.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/comments.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/group.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/group.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/in_theaters.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/in_theaters.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/reviews.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/reviews.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/subject_26266893.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/subject_26266893.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/top250.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/top250.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/weekly.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/weekly.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock/works.json" beforeDir="false" afterPath="$PROJECT_DIR$/assets/data/mock/works.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/widget_test.dart" beforeDir="false" afterPath="$PROJECT_DIR$/test/widget_test.dart" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -84,7 +1042,9 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
     &quot;Flutter.main.dart (1).executor&quot;: &quot;Debug&quot;,
+    &quot;Flutter.main.dart (算法).executor&quot;: &quot;Debug&quot;,
     &quot;Flutter.main.dart.executor&quot;: &quot;Debug&quot;,
     &quot;Flutter.main_debug.dart.executor&quot;: &quot;Debug&quot;,
     &quot;Flutter.main_profile.dart.executor&quot;: &quot;Run&quot;,
@@ -98,6 +1058,7 @@
     &quot;com.google.services.firebase.aqiPopupShown&quot;: &quot;true&quot;,
     &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;io.flutter.project.isFirstOpen&quot;: &quot;true&quot;,
     &quot;io.flutter.reload.alreadyRun&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/wupeng/Desktop/code/FlutterApp&quot;,
@@ -122,7 +1083,7 @@
     </key>
   </component>
   <component name="RunManager" selected="Flutter.main.dart">
-    <configuration name="main.dart (1)" type="FlutterRunConfigurationType" factoryName="Flutter" temporary="true" nameIsGenerated="true">
+    <configuration name="main.dart (算法)" type="FlutterRunConfigurationType" factoryName="Flutter" temporary="true">
       <option name="filePath" value="$PROJECT_DIR$/component_demos/alg_demo/lib/main.dart" />
       <method v="2" />
     </configuration>
@@ -141,11 +1102,11 @@
       <item itemvalue="Flutter.main.dart" />
       <item itemvalue="Flutter.main_debug.dart" />
       <item itemvalue="Flutter.main_profile.dart" />
-      <item itemvalue="Flutter.main.dart (1)" />
+      <item itemvalue="Flutter.main.dart (算法)" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Flutter.main.dart (1)" />
+        <item itemvalue="Flutter.main.dart (算法)" />
       </list>
     </recent_temporary>
   </component>

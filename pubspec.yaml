@@ -18,19 +18,27 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ">=2.12.0 <4.0.0"
+  # 3.12 是 lib/weather_app/ 里私有命名参数、通配符变量和 switch 表达式的下限；
+  # lib/demos/ 的 super.key、增强枚举只需 2.17。原先是 2.12 → 2.17 → 3.12
+  sdk: ">=3.12.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  alg_demo:
-    path: ./component_demos/alg_demo
-  flutter_demo:
-    path: ./component_demos/flutter_demo
-  performance_demo:
-    path: ./component_demos/performance_demo
-  leak_detector:
-    path: ./component_demos/leak_detector
+
+  # ── 原 component_demos/* 子包并入主工程后补的依赖 ──
+  # src/main 全部在 lib/demos/ 下，不再作为独立 package 引用
+  ffi: ^2.1.3            # log_core_ffi：dart:ffi 调 C 日志核心
+  sqflite: ^2.2.6        # leak_detector：泄漏记录落库
+  path: ^1.8.2           # leak_detector：数据库路径拼接
+  bloc: ^9.1.0           # flutter_demo/state_management/bloc
+  flutter_bloc: 9.1.0
+  get: 4.7.2             # flutter_demo/state_management/getx
+  rxdart: 0.28.0         # flutter_demo/state_management/bloc
+  flutter_riverpod: ^2.6.1
+  rive: 0.13.20          # performance_demo/lazy：10 个 .riv 动画
+  flutter_lorem: ^2.0.0  # performance_demo：占位文本
+  path_provider: ^2.1.0  # performance_demo/memory：文件读写 Demo
 
   sentry_flutter: 9.25.0
   vm_service: 11.2.0
@@ -43,7 +51,9 @@ dependencies:
   pointycastle: 4.0.0
   args: ^1.6.0
 
-  dio: 5.8.0+1
+  # 5.11.1 是 weather_app 开发和测试时的版本；5.8/5.9 删掉了
+  # DioExceptionType.transformTimeout，会让它的错误映射表编译不过
+  dio: 5.11.1
   dio_http_cache: ^0.3.0
   crypto: 3.0.6
   fluttertoast: 8.2.12
@@ -63,20 +73,13 @@ dependencies:
 
   # ── 内存泄漏检测（仅 Debug/Profile 生效）──
   leak_tracker: ^11.0.2
+  go_router: ^18.1.3
 
 dependency_overrides:
   cupertino_icons: ^1.0.8
   font_awesome_flutter: 11.0.0
   vm_service: 11.2.0
   sentry_flutter: 9.25.0
-  leak_detector:
-    path: ./component_demos/leak_detector
-  alg_demo:
-    path: ./component_demos/alg_demo
-  flutter_demo:
-    path: ./component_demos/flutter_demo
-  performance_demo:
-    path: ./component_demos/performance_demo
   english_words: ^3.1.3
   encrypt: 5.0.1
   flutter_cache_manager: 3.4.1
@@ -84,7 +87,7 @@ dependency_overrides:
   webview_flutter: 0.3.3+1
   pointycastle: 4.0.0
   args: ^1.6.0
-  dio: 5.8.0+1
+  dio: 5.11.1
   dio_http_cache: ^0.3.0
   crypto: 3.0.6
   fluttertoast: 8.2.12
@@ -132,11 +135,13 @@ flutter:
     - assets/loading.json
     - assets/bumble_bee_captions.srt
     - assets/images/
-    - mock/
-    - jsons/
+    # 离线假数据。assets/data 下是 Util.mock() 真在读的，mock 子目录是豆瓣接口的遗留数据。
+    - assets/data/
+    - assets/data/mock/
     - assets/design_course/
     - assets/fitness_app/
     - assets/hotel/
+    - assets/demos/performance/   # 原 performance_demo/assets/*.riv
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/assets-and-images/#resolution-aware.

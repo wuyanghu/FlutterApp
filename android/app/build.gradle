@@ -36,6 +36,13 @@ android {
         disable 'InvalidPackage'
     }
 
+    // C 日志核心（dart:ffi）直接编进主工程：产出 liblog_core_ffi.so，随 APK 一起打包。
+    externalNativeBuild {
+        cmake {
+            path "../../native/log_core_ffi/CMakeLists.txt"
+        }
+    }
+
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId "com.example.flutterapp"

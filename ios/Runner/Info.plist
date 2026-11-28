@@ -24,6 +24,12 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>用于与蓝牙设备通信（BLE 广播与数据接收 Demo）。</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>用于与蓝牙设备通信（BLE 广播与数据接收 Demo）。</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>用于局域网内 UDP 广播的寻址 Demo（发送与接收广播报文）。</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
