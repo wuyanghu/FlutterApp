@@ -49,7 +49,15 @@ class SearchError extends SearchState {
 /// 敲 "hangzhou" 会发出 8 个请求，还可能把更早前缀的结果盖在更晚的那次之上。
 class SearchController extends Notifier<SearchState> {
   @override
-  SearchState build() => const SearchInitial();
+  SearchState build() {
+    // Notifier 没有 dispose 生命周期，清理只能挂在 ref.onDispose 上；
+    // 否则 provider 销毁后防抖 Timer 和进行中的请求都还活着。
+    ref.onDispose(() {
+      _debounce?.cancel();
+      _inFlight?.cancel();
+    });
+    return const SearchInitial();
+  }
 
   WeatherRepository get _repo => ref.read(weatherRepositoryProvider);
 
@@ -125,12 +133,6 @@ class SearchController extends Notifier<SearchState> {
     _abortInFlight();
     ref.read(selectedPlaceProvider.notifier).state = place;
     state = const SearchInitial();
-  }
-
-  @override
-  void dispose() {
-    _debounce?.cancel();
-    _inFlight?.cancel();
   }
 }
 

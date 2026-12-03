@@ -19,10 +19,27 @@ void main() {
     expect(find.byType(DemosPage), findsOneWidget);
     expect(find.byType(AppBar), findsOneWidget);
 
-    // Demos 第一项可见，说明内容真的铺开了
-    expect(find.text('算法题'), findsOneWidget);
-    // Flutter 实战 demo 已经是二级入口，作为 Demos 里的一条磁贴存在
+    // Demos 首项可见，说明内容真的铺开了
+    expect(find.text('RepaintBoundary · 重绘边界'), findsOneWidget);
+
+    // 后续分组在列表下方，按真实交互滚动过去再断言
+    final Finder demosList = find.descendant(
+      of: find.byType(DemosPage),
+      matching: find.byType(ListView),
+    );
+    await tester.dragUntilVisible(
+      find.text('Flutter 实战 Demo'),
+      demosList,
+      const Offset(0, -300),
+    );
     expect(find.text('Flutter 实战 Demo'), findsOneWidget);
+
+    await tester.dragUntilVisible(
+      find.text('算法题'),
+      demosList,
+      const Offset(0, -300),
+    );
+    expect(find.text('算法题'), findsOneWidget);
   });
 
   testWidgets('抽屉里不再重复 FFI 与 Swift 入口', (WidgetTester tester) async {

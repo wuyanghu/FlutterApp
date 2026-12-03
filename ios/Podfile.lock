@@ -1,27 +1,18 @@
 PODS:
   - CocoaAsyncSocket (7.6.5)
   - Flutter (1.0.0)
-  - flutter_webview_plugin (0.0.1):
-    - Flutter
   - fluttertoast (0.0.2):
-    - Flutter
-  - package_info (0.0.1):
     - Flutter
   - rive_common (0.0.1):
     - Flutter
   - SwiftStudyNative (0.1.0):
     - CocoaAsyncSocket (~> 7.6)
-  - webview_flutter (0.0.1):
-    - Flutter
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
-  - flutter_webview_plugin (from `.symlinks/plugins/flutter_webview_plugin/ios`)
   - fluttertoast (from `.symlinks/plugins/fluttertoast/ios`)
-  - package_info (from `.symlinks/plugins/package_info/ios`)
   - rive_common (from `.symlinks/plugins/rive_common/ios`)
   - SwiftStudyNative (from `SwiftStudyNative`)
-  - webview_flutter (from `.symlinks/plugins/webview_flutter/ios`)
 
 SPEC REPOS:
   trunk:
@@ -30,28 +21,19 @@ SPEC REPOS:
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
-  flutter_webview_plugin:
-    :path: ".symlinks/plugins/flutter_webview_plugin/ios"
   fluttertoast:
     :path: ".symlinks/plugins/fluttertoast/ios"
-  package_info:
-    :path: ".symlinks/plugins/package_info/ios"
   rive_common:
     :path: ".symlinks/plugins/rive_common/ios"
   SwiftStudyNative:
     :path: SwiftStudyNative
-  webview_flutter:
-    :path: ".symlinks/plugins/webview_flutter/ios"
 
 SPEC CHECKSUMS:
   CocoaAsyncSocket: 065fd1e645c7abab64f7a6a2007a48038fdc6a99
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  flutter_webview_plugin: ed9e8a6a96baf0c867e90e1bce2673913eeac694
   fluttertoast: 21eecd6935e7064cc1fcb733a4c5a428f3f24f0f
-  package_info: 873975fc26034f0b863a300ad47e7f1ac6c7ec62
   rive_common: 4743dbfd2911c99066547a3c6454681e0fa907df
   SwiftStudyNative: 84645987fcb73ed8c2f5ec19caefda2705dff123
-  webview_flutter: 1aa7604e6cdb451a9b7ed2c37d5454c0b440246b
 
 PODFILE CHECKSUM: 73d5a113e357d0e81caeeda7ed513003044788fd
 

@@ -333,14 +333,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_webview_plugin:
-    dependency: "direct main"
-    description:
-      name: flutter_webview_plugin
-      sha256: ec410b10822b06432e11f9680b319609d6f34bcdabb31fcc4990ac8a2aaf9ff0
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.4.0"
   fluttertoast:
     dependency: "direct main"
     description:
@@ -549,14 +541,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
-  package_info:
-    dependency: "direct main"
-    description:
-      name: package_info
-      sha256: "131eac71f589d1f7c52794ebf300bfc0a52c88ea26a0c89f2bbd90935774b7d6"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.4.3+4"
   package_info_plus:
     dependency: transitive
     description:
@@ -1026,14 +1010,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
-  webview_flutter:
-    dependency: "direct main"
-    description:
-      name: webview_flutter
-      sha256: b21d5f594ebfc63743badebb5bfbb78d59a63bf00b499cd7bcd373de1c280466
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.3.3+1"
   win32:
     dependency: transitive
     description:
