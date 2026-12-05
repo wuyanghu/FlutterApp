@@ -1,0 +1,54 @@
+name: AI CR Pre-review
+
+# 非阻塞预审：只贴建议评论，不做 required check。
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths-ignore:
+      - '**.md'
+      - '.idea/**'
+      - 'build/**'
+      - '**/*.g.dart'
+      - '**/*.freezed.dart'
+      - 'ios/Pods/**'
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: ai-cr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  ai-review:
+    # fork PR 拿不到 Secrets，直接跳过
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run AI review
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+
+          MODEL_BASE_URL: ${{ secrets.MODEL_BASE_URL }}
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          MODEL_NAME: ${{ secrets.MODEL_NAME }}
+
+          MIN_CONFIDENCE: '0.7'
+          MAX_DIFF_LINES: '800'
+          MAX_FINDINGS: '8'
+        run: python .ai-review/review.py
