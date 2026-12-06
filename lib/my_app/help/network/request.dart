@@ -72,7 +72,7 @@ class ThinkingNetwork {
     Map<String, dynamic> headers = httpClient.options.headers;
     headers.addAll(<String, dynamic>{
       "Action": "query_thinking_topic",
-      "RSIEncryptKey": Util.RSAEncrypted(md5)
+      "RSIEncryptKey": await Util.RSAEncrypted(md5)
     });
 
     var res = await httpClient.get(
