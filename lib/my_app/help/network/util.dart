@@ -3,8 +3,6 @@ import 'package:convert/convert.dart';
 import 'package:crypto/crypto.dart';
 import 'package:encrypt/encrypt.dart';
 import 'package:flutter/services.dart';
-import 'package:encrypt/encrypt.dart';
-import 'package:encrypt/encrypt_io.dart';
 import 'package:pointycastle/asymmetric/api.dart';
 
 class Util {
@@ -21,7 +19,10 @@ class Util {
   // }
 
   static Future<String> RSAEncrypted(String data) async {
-    final publicKey = await parseKeyFromFile<RSAPublicKey>('test/public.pem');
+    // 公钥是随 App 打包的 asset，不能按文件系统路径读取：
+    // 真机/发布包中不存在 test/public.pem，会抛 PathNotFoundException。
+    final publicKeyPem = await rootBundle.loadString('assets/public.pem');
+    final publicKey = RSAKeyParser().parse(publicKeyPem) as RSAPublicKey;
     final encrypter = Encrypter(RSA(publicKey: publicKey));
 
     final encrypted = encrypter.encrypt(data);
