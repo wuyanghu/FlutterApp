@@ -9,16 +9,25 @@ class TabDemo extends StatefulWidget {
   State<TabDemo> createState() => _TabDemoState();
 }
 
-class _TabDemoState extends State<TabDemo> with SingleTickerProviderStateMixin {
+class _TabDemoState extends State<TabDemo> with TickerProviderStateMixin {
+  TabController? _tabController;
+
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
-    TabController tabController = TabController(length: 2, vsync: this);
+    _tabController = TabController(length: 2, vsync: this);
 
-    Future.delayed(Duration(seconds: 1), () {
-      tabController = TabController(length: 2, vsync: this);
+    Future.delayed(const Duration(seconds: 1), () {
+      if (!mounted) return;
+      _tabController?.dispose();
+      _tabController = TabController(length: 2, vsync: this);
     });
+  }
+
+  @override
+  void dispose() {
+    _tabController?.dispose();
+    super.dispose();
   }
 
   @override
