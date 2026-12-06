@@ -206,6 +206,10 @@ class _CirclePageState extends State<CirclePage> {
                   imageUrl: DYBase.ossUrl + model.getUser().image,
                   placeholder: (BuildContext context, String url) {
                     return Image.asset('assets/bling/me/me_header.png');
+                  },
+                  errorWidget: (context, url, error) {
+                    return Image.asset('assets/bling/me/me_header.png',
+                        width: 40, height: 40);
                   }),
           SizedBox(
             width: 10,
@@ -287,21 +291,44 @@ class _CirclePageState extends State<CirclePage> {
       }
       Size size = getImageSize(Size(width.toDouble(), height.toDouble()));
       String url = "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4";
+      // 视频类型不能把 mp4 地址交给图片解码器，否则会抛 "Invalid image data"。
+      // 单图则使用真实的图片地址作为缩略图。
+      final String? imageUrl = model.isOnePic()
+          ? DYBase.ossUrl + (model.pictures![0].url ?? '')
+          : null;
       return SliverToBoxAdapter(
         child: InkWell(
             child: Padding(
                 padding: EdgeInsets.only(left: 10),
                 child: Stack(
                   children: [
-                    CachedNetworkImage(
-                      width: size.width,
-                      height: size.height,
-                      alignment: Alignment(-1, 0),
-                      imageUrl: url,
-                      placeholder: (BuildContext context, String url) {
-                        return customCircularProgressIndicator();
-                      },
-                    ),
+                    imageUrl != null
+                        ? CachedNetworkImage(
+                            width: size.width,
+                            height: size.height,
+                            alignment: Alignment(-1, 0),
+                            imageUrl: imageUrl,
+                            placeholder:
+                                (BuildContext context, String url) {
+                              return customCircularProgressIndicator();
+                            },
+                            errorWidget: (context, url, error) {
+                              return Container(
+                                width: size.width,
+                                height: size.height,
+                                color: Colors.black12,
+                                child: Icon(
+                                  Icons.broken_image,
+                                  color: Colors.grey,
+                                ),
+                              );
+                            },
+                          )
+                        : Container(
+                            width: size.width,
+                            height: size.height,
+                            color: Colors.black12,
+                          ),
                     model.isOnePic()
                         ? SizedBox()
                         : SizedBox(
@@ -318,7 +345,8 @@ class _CirclePageState extends State<CirclePage> {
                 )),
             onTap: () {
               if (model.isOnePic()) {
-                _showPhotoGallery([url], tag: model.accountId!);
+                _showPhotoGallery(model.pictureSfullUrl(),
+                    tag: model.accountId!);
               } else {
                 Navigator.push(context, MaterialPageRoute(builder: (context) {
                   return BumbleBeeRemoteVideo(
@@ -463,6 +491,10 @@ class _CirclePageState extends State<CirclePage> {
                   return Image.asset(
                     "assets/bling/me/me_header.png",
                   );
+                },
+                errorWidget: (context, url, error) {
+                  return Image.asset("assets/bling/me/me_header.png",
+                      width: 40, height: 40);
                 }),
             SizedBox(
               width: 12,
@@ -584,6 +616,11 @@ class _CirclePageState extends State<CirclePage> {
           imageUrl: url,
           placeholder: (BuildContext context, String url) {
             return customCircularProgressIndicator();
+          },
+          errorWidget: (context, url, error) {
+            return const Center(
+              child: Icon(Icons.broken_image, color: Colors.grey),
+            );
           },
         ));
   }
