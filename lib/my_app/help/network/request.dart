@@ -66,8 +66,11 @@ class ThinkingNetwork {
     String dateStr = formatDate(
         DateTime.now(), [yyyy, "-", mm, "-", dd, " ", HH, ":", nn, ":", ss]);
     String md5 = Util.generateMd5(dateStr);
-    Map headers = httpClient.options.headers;
-    headers.addAll({
+    // options.headers 的运行时类型是 Map<String, dynamic>，若用裸 Map 接收再传
+    // 无类型参数的 map 字面量，字面量会被推断成 _Map<dynamic, dynamic>，在
+    // addAll 的协变参数检查处抛出 TypeError。这里显式声明泛型避免该问题。
+    Map<String, dynamic> headers = httpClient.options.headers;
+    headers.addAll(<String, dynamic>{
       "Action": "query_thinking_topic",
       "RSIEncryptKey": Util.RSAEncrypted(md5)
     });
