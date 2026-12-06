@@ -31,6 +31,7 @@ import 'package:flutter_app/demos/flutter_demo/painting/custom_paint/gradient_ci
 import 'package:flutter_app/demos/flutter_demo/painting/custom_paint/turn_box_page.dart';
 import 'package:flutter_app/demos/flutter_demo/painting/renderobject_paint/custom_checkbox_page.dart';
 import 'package:flutter_app/demos/flutter_demo/painting/renderobject_paint/done_widget.dart';
+import 'package:flutter_app/demos/pdf/pdf_viewer_page.dart';
 import 'package:flutter_app/demos/performance/lazy/iv_builder_page.dart';
 import 'package:flutter_app/demos/performance/lazy/iv_builder_table_page.dart';
 import 'package:flutter_app/demos/performance/lazy/iv_slow_page.dart';
@@ -144,6 +145,9 @@ final List<AppRouteEntry> demoRouteEntries = <AppRouteEntry>[
       (BuildContext context) => SymmetricSliderDemo()),
   AppRouteEntry(SwitchDemo.route, (BuildContext context) => SwitchDemo()),
   AppRouteEntry(TabDemo.route, (BuildContext context) => TabDemo()),
+
+  // ── 文档与媒体 ──
+  AppRouteEntry(PdfViewerPage.route, (BuildContext context) => PdfViewerPage()),
 
   // ── 完整子应用 ──
   // 直接跳 weather_app 的 HomeScreen，不额外包一层入口 Widget。

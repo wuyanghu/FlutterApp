@@ -1,5 +1,7 @@
 PODS:
   - CocoaAsyncSocket (7.6.5)
+  - easy_pdf_viewer (1.0.8):
+    - Flutter
   - Flutter (1.0.0)
   - fluttertoast (0.0.2):
     - Flutter
@@ -9,6 +11,7 @@ PODS:
     - CocoaAsyncSocket (~> 7.6)
 
 DEPENDENCIES:
+  - easy_pdf_viewer (from `.symlinks/plugins/easy_pdf_viewer/ios`)
   - Flutter (from `Flutter`)
   - fluttertoast (from `.symlinks/plugins/fluttertoast/ios`)
   - rive_common (from `.symlinks/plugins/rive_common/ios`)
@@ -19,6 +22,8 @@ SPEC REPOS:
     - CocoaAsyncSocket
 
 EXTERNAL SOURCES:
+  easy_pdf_viewer:
+    :path: ".symlinks/plugins/easy_pdf_viewer/ios"
   Flutter:
     :path: Flutter
   fluttertoast:
@@ -30,6 +35,7 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   CocoaAsyncSocket: 065fd1e645c7abab64f7a6a2007a48038fdc6a99
+  easy_pdf_viewer: 92a716add4c1703a35e1734979caa7c689dcddd5
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
   fluttertoast: 21eecd6935e7064cc1fcb733a4c5a428f3f24f0f
   rive_common: 4743dbfd2911c99066547a3c6454681e0fa907df

@@ -15,20 +15,22 @@ let package = Package(
         .library(name: "FlutterGeneratedPluginSwiftPackage", type: .static, targets: ["FlutterGeneratedPluginSwiftPackage"])
     ],
     dependencies: [
-        .package(name: "package_info_plus", path: "../.packages/package_info_plus-8.3.0"),
-        .package(name: "path_provider_foundation", path: "../.packages/path_provider_foundation-2.4.1"),
-        .package(name: "sentry_flutter", path: "../.packages/sentry_flutter-9.25.0"),
-        .package(name: "shared_preferences_foundation", path: "../.packages/shared_preferences_foundation-2.5.4"),
-        .package(name: "sqflite_darwin", path: "../.packages/sqflite_darwin-2.4.2"),
-        .package(name: "video_player_avfoundation", path: "../.packages/video_player_avfoundation-2.7.1"),
+        .package(name: "firebase_core", path: "../.packages/firebase_core-5.2.0"),
+        .package(name: "firebase_crashlytics", path: "../.packages/firebase_crashlytics-6.1.0"),
+        .package(name: "package_info_plus", path: "../.packages/package_info_plus-10.2.2"),
+        .package(name: "sentry_flutter", path: "../.packages/sentry_flutter-10.7.0"),
+        .package(name: "shared_preferences_foundation", path: "../.packages/shared_preferences_foundation-2.5.7"),
+        .package(name: "sqflite_darwin", path: "../.packages/sqflite_darwin-2.4.6"),
+        .package(name: "video_player_avfoundation", path: "../.packages/video_player_avfoundation-2.12.1"),
         .package(name: "FlutterFramework", path: "../.packages/FlutterFramework")
     ],
     targets: [
         .target(
             name: "FlutterGeneratedPluginSwiftPackage",
             dependencies: [
+                .product(name: "firebase-core", package: "firebase_core"),
+                .product(name: "firebase-crashlytics", package: "firebase_crashlytics"),
                 .product(name: "package-info-plus", package: "package_info_plus"),
-                .product(name: "path-provider-foundation", package: "path_provider_foundation"),
                 .product(name: "sentry-flutter", package: "sentry_flutter"),
                 .product(name: "shared-preferences-foundation", package: "shared_preferences_foundation"),
                 .product(name: "sqflite-darwin", package: "sqflite_darwin"),

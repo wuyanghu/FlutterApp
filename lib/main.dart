@@ -1,6 +1,8 @@
 import 'dart:async';
 import 'dart:collection';
 
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_app/my_app/login/login_share.dart';
@@ -13,6 +15,8 @@ import 'package:leak_tracker/leak_tracker.dart';
 import 'package:flutter_app/router/app_router.dart';
 import 'package:flutter_app/router/unknown_page.dart';
 import 'package:go_router/go_router.dart';
+
+import 'firebase_options.dart';
 
 /// 路由日志记录器（循环队列，保留最近 20 条）
 final _routeLog = Queue<Map<String, String>>();
@@ -336,6 +340,9 @@ void _printLeakedNode(int index, dynamic node) {
 }
 
 void main() async {
+  // 启动埋点计时：从 main 入口到首帧
+  final startupWatch = Stopwatch()..start();
+
   // 将 debugPrint 指定为空的执行体, 所以它什么也不做
   debugPrint = (String? message, {int? wrapWidth}) {};
 
@@ -354,13 +361,26 @@ void main() async {
   //   appRunner: () => runApp(MyApp()),
   // );
   runZonedGuarded(() async {
+    // 初始化 Firebase（Crashlytics 依赖它）
+    SentryWidgetsFlutterBinding.ensureInitialized();
+    await Firebase.initializeApp(
+      options: DefaultFirebaseOptions.currentPlatform,
+    );
+    // Debug 模式默认不采集，避免测试崩溃污染面板。
+    // 需要验证时用真实入口启动并加：--dart-define=FORCE_CRASHLYTICS=true
+    if (!kIsWeb) {
+      await FirebaseCrashlytics.instance.setCrashlyticsCollectionEnabled(
+        !kDebugMode || const bool.fromEnvironment('FORCE_CRASHLYTICS'),
+      );
+    }
+
     await SentryFlutter.init((options) {
       options.dsn =
           'https://06005edd867f982d76a48de50f1d6cc7@o4509348600741888.ingest.us.sentry.io/4509348760322048';
 
       // ── 基础配置 ──
+      // Sentry 10 起 Logs 默认开启，无需 enableLogs
       options.tracesSampleRate = 1.0; // 性能追踪采样率（1.0 = 100%）
-      options.profilesSampleRate = 1.0; // 性能分析采样率
       options.sendDefaultPii = true; // 发送默认 PII（用户 IP、设备信息等）
       options.debug = kDebugMode; // Debug 模式下输出 SDK 日志
 
@@ -387,18 +407,39 @@ void main() async {
       // enableUserInteractionBreadcrumbs 默认为 true，记录交互面包屑
     }, appRunner: () {
       SentryWidgetsFlutterBinding.ensureInitialized();
-      return runApp(SentryWidget(
+      Sentry.logger.info('app_start', attributes: {
+        'mode': SentryAttribute.string(kDebugMode ? 'debug' : 'release'),
+      });
+      runApp(SentryWidget(
           child: DefaultAssetBundle(
         bundle: SentryAssetBundle(),
         child: MyApp(),
       )));
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        final startupMs = startupWatch.elapsedMilliseconds;
+        Sentry.logger.info('app_first_frame', attributes: {
+          'startup_ms': SentryAttribute.int(startupMs),
+        });
+        Sentry.metrics.distribution(
+          'app.startup_ms',
+          startupMs,
+          unit: SentryMetricUnit.millisecond,
+        );
+      });
     });
 
     // 捕获同步 Flutter 错误
     FlutterError.onError = (FlutterErrorDetails details) {
+      if (!kIsWeb) {
+        FirebaseCrashlytics.instance.recordFlutterFatalError(details);
+      }
       Sentry.captureException(details.exception, stackTrace: details.stack);
     };
   }, (exception, stackTrace) async {
+    if (!kIsWeb) {
+      await FirebaseCrashlytics.instance
+          .recordError(exception, stackTrace, fatal: true);
+    }
     await Sentry.captureException(exception, stackTrace: stackTrace);
   });
   // runApp(MyApp());

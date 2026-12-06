@@ -49,3 +49,6 @@ app.*.map.json
 
 # FVM Version Cache
 .fvm/
+
+# WorkBuddy 本地工作产物（备份 / 报告 / 脚本）
+.workbuddy/

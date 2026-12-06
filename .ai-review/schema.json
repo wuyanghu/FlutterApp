@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI CR pre-review result",
+  "type": "object",
+  "required": ["findings"],
+  "additionalProperties": false,
+  "properties": {
+    "findings": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "line",
+          "severity",
+          "category",
+          "confidence",
+          "problem",
+          "evidence",
+          "suggestion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "diff 中的文件路径，必须与 ### 标题一致"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "diff 中标注的 L<数字> 行号"
+          },
+          "severity": {
+            "enum": ["P0", "P1", "P2"]
+          },
+          "category": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "problem": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "evidence": {
+            "type": "string",
+            "maxLength": 400
+          },
+          "suggestion": {
+            "type": "string",
+            "maxLength": 600
+          }
+        }
+      }
+    }
+  }
+}

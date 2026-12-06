@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.user.sentry-autofix</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>/Users/wupeng/Desktop/code/FlutterApp/tool/sentry_autofix/run.sh</string>
+    <string>--limit</string>
+    <string>2</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>600</integer>
+  <key>RunAtLoad</key>
+  <false/>
+  <key>StandardOutPath</key>
+  <string>/Users/wupeng/.sentry_autofix/launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/wupeng/.sentry_autofix/launchd.err.log</string>
+</dict>
+</plist>

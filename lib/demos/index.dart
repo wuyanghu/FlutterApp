@@ -9,6 +9,7 @@ import 'package:flutter_app/demos/layout_boundary/layout_boundary_page.dart'
 import 'package:flutter_app/demos/flutter_demo/main.dart' show FlutterDemoHomePage;
 import 'package:flutter_app/demos/leak_detector/leak_detector.dart'
     show LeakedInfo, getLeakedRecording, showLeakedInfoPage;
+import 'package:flutter_app/demos/pdf/pdf_viewer_page.dart' show PdfViewerPage;
 import 'package:flutter_app/demos/performance/main.dart' show PerformanceApp;
 import 'package:flutter_app/demos/video_pool/main.dart' show VideoPoolPage;
 import 'package:flutter_app/demos/page_restore/page_restore_page.dart'
@@ -248,6 +249,22 @@ class _DemosPageState extends State<DemosPage> {
                 );
               }
             },
+          ),
+        ],
+      ),
+      _DemoGroup(
+        title: '文档与媒体',
+        icon: Icons.picture_as_pdf_outlined,
+        entries: <_DemoEntry>[
+          _DemoEntry(
+            icon: Icons.picture_as_pdf,
+            title: 'PDF 阅读器 · easy_pdf_viewer',
+            subtitle: '打开 1000+ 页的内置 PDF：原生逐页栅格化，Dart 侧懒加载 + 缩放翻页',
+            keywords: <String>[
+              'PDF', 'easy_pdf_viewer', '阅读器', '翻页', '缩放', 'PdfRenderer',
+              'CGPDFDocument', '大文件', '懒加载', 'lazyLoad',
+            ],
+            route: PdfViewerPage.route,
           ),
         ],
       ),
